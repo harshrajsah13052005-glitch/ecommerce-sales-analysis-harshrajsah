@@ -1,0 +1,601 @@
+order_id,order_date,customer_id,state,category,product,unit_price,quantity,discount_pct
+ORD00001,2025-05-21,CUST0027,Uttar Pradesh,Electronics,Wireless Mouse,599,1,0.0
+ORD00002,2025-01-16,CUST0130,Bihar,Books,Python Basics,499,1,0.0
+ORD00003,2025-04-23,CUST0002,Delhi,Fashion,Backpack,1199,2,0.05
+ORD00004,2025-05-23,CUST0027,Uttar Pradesh,Books,Business Analytics,799,1,0.05
+ORD00005,2025-07-03,CUST0068,Bihar,Books,Python Basics,499,3,0.15
+ORD00006,2025-07-13,CUST0161,Karnataka,Books,Python Basics,499,1,0.05
+ORD00007,2025-01-24,CUST0021,Maharashtra,Fashion,T-Shirt,699,2,0.05
+ORD00008,2025-05-23,CUST0042,Karnataka,Electronics,USB Drive,499,2,0.05
+ORD00009,2025-12-10,CUST0156,Delhi,Home & Kitchen,Water Bottle,399,1,0.0
+ORD00010,2025-08-25,CUST0057,Karnataka,Fashion,Jeans,1599,1,0.15
+ORD00011,2025-01-17,CUST0069,Uttar Pradesh,Electronics,Headphones,1499,3,0.1
+ORD00012,2025-04-19,CUST0165,Madhya Pradesh,Fashion,Sneakers,2499,2,0.1
+ORD00013,2025-03-13,CUST0138,West Bengal,Fashion,Sneakers,2499,1,0.15
+ORD00014,2025-07-05,CUST0131,Madhya Pradesh,Books,Excel Handbook,399,1,0.0
+ORD00015,2025-02-26,CUST0175,Rajasthan,Electronics,Wireless Mouse,599,1,0.0
+ORD00016,2025-07-15,CUST0136,West Bengal,Electronics,USB Drive,499,2,0.1
+ORD00017,2025-12-16,CUST0165,Karnataka,Electronics,Wireless Mouse,599,4,0.05
+ORD00018,2025-08-11,CUST0068,Delhi,Electronics,Keyboard,999,1,0.0
+ORD00019,2025-11-24,CUST0040,Karnataka,Electronics,Keyboard,999,2,0.0
+ORD00020,2025-11-03,CUST0029,Karnataka,Fashion,T-Shirt,699,1,0.0
+ORD00021,2025-01-30,CUST0021,Uttar Pradesh,Home & Kitchen,Water Bottle,399,1,0.15
+ORD00022,2025-09-30,CUST0169,Madhya Pradesh,Books,Python Basics,499,3,0.0
+ORD00023,2025-09-28,CUST0055,Maharashtra,Fashion,Sneakers,2499,4,0.1
+ORD00024,2025-12-10,CUST0133,Madhya Pradesh,Home & Kitchen,Cookware Set,1799,2,0.1
+ORD00025,2025-04-26,CUST0151,Maharashtra,Electronics,Headphones,1499,1,0.0
+ORD00026,2025-02-06,CUST0059,Uttar Pradesh,Fashion,T-Shirt,699,3,0.0
+ORD00027,2025-02-06,CUST0172,Madhya Pradesh,Electronics,Keyboard,999,2,0.05
+ORD00028,2025-10-20,CUST0122,Rajasthan,Fashion,Jeans,1599,2,0.0
+ORD00029,2025-02-19,CUST0109,Rajasthan,Fashion,T-Shirt,699,2,0.05
+ORD00030,2025-12-11,CUST0016,Rajasthan,Books,Python Basics,499,2,0.0
+ORD00031,2025-05-08,CUST0115,Delhi,Home & Kitchen,Mixer Grinder,2899,1,0.15
+ORD00032,2025-05-23,CUST0114,Uttar Pradesh,Books,Data Analysis Guide,699,2,0.0
+ORD00033,2025-02-17,CUST0043,Rajasthan,Electronics,Wireless Mouse,599,4,0.0
+ORD00034,2025-04-20,CUST0043,Rajasthan,Books,Excel Handbook,399,3,0.0
+ORD00035,2025-05-16,CUST0074,Rajasthan,Electronics,USB Drive,499,4,0.1
+ORD00036,2025-04-08,CUST0149,Bihar,Books,Data Analysis Guide,699,1,0.0
+ORD00037,2025-01-26,CUST0136,Delhi,Home & Kitchen,Mixer Grinder,2899,2,0.15
+ORD00038,2025-04-06,CUST0173,Maharashtra,Electronics,Wireless Mouse,599,1,0.0
+ORD00039,2025-10-19,CUST0011,Uttar Pradesh,Books,Python Basics,499,1,0.15
+ORD00040,2025-05-14,CUST0062,West Bengal,Books,Business Analytics,799,1,0.05
+ORD00041,2025-12-10,CUST0081,Uttar Pradesh,Books,Data Analysis Guide,699,2,0.1
+ORD00042,2025-11-15,CUST0019,Maharashtra,Electronics,USB Drive,499,5,0.0
+ORD00043,2025-06-28,CUST0095,West Bengal,Home & Kitchen,Water Bottle,399,4,0.0
+ORD00044,2025-10-06,CUST0168,Bihar,Fashion,Backpack,1199,3,0.15
+ORD00045,2025-03-10,CUST0142,Delhi,Home & Kitchen,Mixer Grinder,2899,1,0.0
+ORD00046,2025-11-06,CUST0053,West Bengal,Home & Kitchen,Bedsheet,899,1,0.05
+ORD00047,2025-01-27,CUST0071,Bihar,Books,Business Analytics,799,1,0.1
+ORD00048,2025-03-08,CUST0042,Madhya Pradesh,Electronics,Keyboard,999,2,0.05
+ORD00049,2025-02-27,CUST0140,Bihar,Books,Python Basics,499,1,0.0
+ORD00050,2025-08-09,CUST0094,Bihar,Home & Kitchen,Water Bottle,399,1,0.05
+ORD00051,2025-12-16,CUST0091,Rajasthan,Home & Kitchen,Water Bottle,399,1,0.0
+ORD00052,2025-03-25,CUST0106,Bihar,Fashion,Jeans,1599,5,0.0
+ORD00053,2025-07-30,CUST0069,Delhi,Fashion,Sneakers,2499,3,0.0
+ORD00054,2025-01-20,CUST0052,Madhya Pradesh,Electronics,USB Drive,499,3,0.0
+ORD00055,2025-04-27,CUST0103,Karnataka,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00056,2025-05-23,CUST0103,Karnataka,Home & Kitchen,Mixer Grinder,2899,1,0.15
+ORD00057,2025-05-14,CUST0010,Uttar Pradesh,Electronics,Wireless Mouse,599,1,0.05
+ORD00058,2025-06-10,CUST0030,Rajasthan,Books,Business Analytics,799,2,0.15
+ORD00059,2025-01-23,CUST0134,Maharashtra,Fashion,Sneakers,2499,3,0.0
+ORD00060,2025-02-05,CUST0160,Karnataka,Home & Kitchen,Cookware Set,1799,4,0.05
+ORD00061,2025-09-17,CUST0084,Rajasthan,Electronics,Keyboard,999,1,0.1
+ORD00062,2025-04-09,CUST0174,Delhi,Home & Kitchen,Water Bottle,399,2,0.1
+ORD00063,2025-10-08,CUST0074,Maharashtra,Home & Kitchen,Cookware Set,1799,3,0.05
+ORD00064,2025-08-27,CUST0131,Madhya Pradesh,Books,Business Analytics,799,2,0.0
+ORD00065,2025-05-26,CUST0086,Uttar Pradesh,Fashion,T-Shirt,699,2,0.15
+ORD00066,2025-04-26,CUST0007,Bihar,Fashion,Sneakers,2499,3,0.0
+ORD00067,2025-11-09,CUST0117,Rajasthan,Fashion,Backpack,1199,3,0.0
+ORD00068,2025-09-11,CUST0168,Bihar,Fashion,Backpack,1199,1,0.0
+ORD00069,2025-04-23,CUST0119,Bihar,Electronics,USB Drive,499,1,0.15
+ORD00070,2025-08-22,CUST0171,Karnataka,Fashion,T-Shirt,699,1,0.1
+ORD00071,2025-10-08,CUST0122,Madhya Pradesh,Books,Excel Handbook,399,2,0.0
+ORD00072,2025-11-23,CUST0125,Maharashtra,Home & Kitchen,Water Bottle,399,1,0.15
+ORD00073,2025-02-09,CUST0070,Karnataka,Home & Kitchen,Cookware Set,1799,3,0.0
+ORD00074,2025-03-12,CUST0178,Delhi,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00075,2025-08-01,CUST0120,Rajasthan,Fashion,T-Shirt,699,2,0.15
+ORD00076,2025-08-04,CUST0179,Bihar,Electronics,Headphones,1499,1,0.15
+ORD00077,2025-01-04,CUST0100,Rajasthan,Books,Excel Handbook,399,4,0.05
+ORD00078,2025-04-23,CUST0008,Rajasthan,Fashion,Backpack,1199,1,0.1
+ORD00079,2025-03-26,CUST0160,Bihar,Home & Kitchen,Cookware Set,1799,3,0.0
+ORD00080,2025-02-12,CUST0119,Delhi,Books,Python Basics,499,2,0.0
+ORD00081,2025-07-14,CUST0084,Karnataka,Electronics,Keyboard,999,1,0.1
+ORD00082,2025-08-04,CUST0121,Bihar,Books,Business Analytics,799,1,0.0
+ORD00083,2025-04-25,CUST0008,Maharashtra,Electronics,Keyboard,999,2,0.0
+ORD00084,2025-11-15,CUST0122,Uttar Pradesh,Fashion,T-Shirt,699,1,0.0
+ORD00085,2025-12-25,CUST0043,Uttar Pradesh,Fashion,Backpack,1199,1,0.05
+ORD00086,2025-02-25,CUST0148,Rajasthan,Fashion,Sneakers,2499,2,0.05
+ORD00087,2025-02-08,CUST0027,West Bengal,Books,Data Analysis Guide,699,2,0.0
+ORD00088,2025-06-27,CUST0018,Karnataka,Electronics,Wireless Mouse,599,2,0.05
+ORD00089,2025-09-08,CUST0163,Madhya Pradesh,Electronics,USB Drive,499,1,0.05
+ORD00090,2025-04-01,CUST0158,Madhya Pradesh,Fashion,Backpack,1199,3,0.05
+ORD00091,2025-10-31,CUST0023,West Bengal,Books,Excel Handbook,399,1,0.0
+ORD00092,2025-08-26,CUST0087,Bihar,Books,Data Analysis Guide,699,2,0.1
+ORD00093,2025-04-04,CUST0067,Karnataka,Books,Business Analytics,799,2,0.05
+ORD00094,2025-10-12,CUST0022,Maharashtra,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00095,2025-10-12,CUST0166,Madhya Pradesh,Books,Excel Handbook,399,3,0.1
+ORD00096,2025-02-17,CUST0178,Maharashtra,Books,Python Basics,499,1,0.1
+ORD00097,2025-08-31,CUST0109,Karnataka,Home & Kitchen,Bedsheet,899,2,0.05
+ORD00098,2025-05-19,CUST0031,Maharashtra,Home & Kitchen,Cookware Set,1799,1,0.0
+ORD00099,2025-10-02,CUST0050,Maharashtra,Home & Kitchen,Mixer Grinder,2899,4,0.0
+ORD00100,2025-10-29,CUST0153,West Bengal,Books,Business Analytics,799,5,0.15
+ORD00101,2025-06-01,CUST0078,Bihar,Electronics,Headphones,1499,1,0.0
+ORD00102,2025-01-24,CUST0075,Delhi,Fashion,Sneakers,2499,5,0.15
+ORD00103,2025-01-07,CUST0123,Madhya Pradesh,Books,Python Basics,499,2,0.1
+ORD00104,2025-01-27,CUST0030,Uttar Pradesh,Home & Kitchen,Water Bottle,399,1,0.1
+ORD00105,2025-02-07,CUST0039,Delhi,Books,Excel Handbook,399,2,0.0
+ORD00106,2025-05-08,CUST0156,Maharashtra,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00107,2025-08-15,CUST0110,West Bengal,Books,Excel Handbook,399,1,0.15
+ORD00108,2025-04-17,CUST0170,Uttar Pradesh,Electronics,Wireless Mouse,599,2,0.05
+ORD00109,2025-03-30,CUST0001,Rajasthan,Fashion,Jeans,1599,2,0.0
+ORD00110,2025-05-30,CUST0073,Madhya Pradesh,Books,Excel Handbook,399,1,0.05
+ORD00111,2025-05-16,CUST0170,Maharashtra,Electronics,Headphones,1499,3,0.15
+ORD00112,2025-10-06,CUST0069,Delhi,Books,Python Basics,499,1,0.0
+ORD00113,2025-03-26,CUST0146,West Bengal,Electronics,Wireless Mouse,599,3,0.15
+ORD00114,2025-08-28,CUST0070,Madhya Pradesh,Books,Python Basics,499,2,0.1
+ORD00115,2025-11-03,CUST0083,West Bengal,Books,Python Basics,499,1,0.1
+ORD00116,2025-04-28,CUST0151,Bihar,Electronics,Wireless Mouse,599,5,0.15
+ORD00117,2025-03-31,CUST0072,Delhi,Home & Kitchen,Mixer Grinder,2899,2,0.1
+ORD00118,2025-02-16,CUST0086,Karnataka,Books,Excel Handbook,399,2,0.1
+ORD00119,2025-06-18,CUST0074,Rajasthan,Electronics,Headphones,1499,2,0.1
+ORD00120,2025-02-15,CUST0030,Rajasthan,Electronics,USB Drive,499,1,0.05
+ORD00121,2025-07-31,CUST0093,Madhya Pradesh,Electronics,USB Drive,499,1,0.15
+ORD00122,2025-04-15,CUST0074,Madhya Pradesh,Books,Python Basics,499,1,0.0
+ORD00123,2025-01-15,CUST0062,Delhi,Books,Python Basics,499,5,0.15
+ORD00124,2025-10-10,CUST0030,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,2,0.0
+ORD00125,2025-09-13,CUST0131,West Bengal,Electronics,Headphones,1499,4,0.05
+ORD00126,2025-08-30,CUST0038,Rajasthan,Books,Excel Handbook,399,1,0.15
+ORD00127,2025-02-05,CUST0088,West Bengal,Fashion,Jeans,1599,1,0.1
+ORD00128,2025-06-02,CUST0169,Madhya Pradesh,Electronics,Keyboard,999,3,0.15
+ORD00129,2025-10-03,CUST0142,Rajasthan,Fashion,Backpack,1199,2,0.05
+ORD00130,2025-04-07,CUST0147,Rajasthan,Books,Business Analytics,799,5,0.0
+ORD00131,2025-01-23,CUST0098,Rajasthan,Fashion,Backpack,1199,1,0.1
+ORD00132,2025-01-19,CUST0085,Uttar Pradesh,Fashion,Backpack,1199,1,0.15
+ORD00133,2025-09-27,CUST0037,Rajasthan,Books,Python Basics,499,4,0.0
+ORD00134,2025-08-29,CUST0087,Rajasthan,Fashion,T-Shirt,699,3,0.05
+ORD00135,2025-12-12,CUST0082,Madhya Pradesh,Electronics,Keyboard,999,3,0.1
+ORD00136,2025-05-01,CUST0059,Uttar Pradesh,Electronics,Wireless Mouse,599,2,0.05
+ORD00137,2025-11-21,CUST0114,Delhi,Books,Python Basics,499,3,0.0
+ORD00138,2025-01-24,CUST0076,Karnataka,Home & Kitchen,Mixer Grinder,2899,1,0.0
+ORD00139,2025-03-16,CUST0145,Delhi,Home & Kitchen,Cookware Set,1799,1,0.1
+ORD00140,2025-02-10,CUST0159,Maharashtra,Fashion,Jeans,1599,2,0.1
+ORD00141,2025-04-29,CUST0118,West Bengal,Books,Data Analysis Guide,699,2,0.05
+ORD00142,2025-05-28,CUST0019,Madhya Pradesh,Electronics,USB Drive,499,2,0.0
+ORD00143,2025-11-24,CUST0117,West Bengal,Home & Kitchen,Bedsheet,899,5,0.05
+ORD00144,2025-09-05,CUST0147,Karnataka,Fashion,Backpack,1199,1,0.1
+ORD00145,2025-01-12,CUST0071,Bihar,Home & Kitchen,Bedsheet,899,5,0.1
+ORD00146,2025-05-27,CUST0156,Karnataka,Electronics,USB Drive,499,3,0.0
+ORD00147,2025-11-14,CUST0161,Uttar Pradesh,Fashion,Jeans,1599,1,0.0
+ORD00148,2025-08-14,CUST0034,Uttar Pradesh,Electronics,Keyboard,999,1,0.05
+ORD00149,2025-08-01,CUST0139,Karnataka,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00150,2025-05-12,CUST0076,Karnataka,Home & Kitchen,Water Bottle,399,4,0.1
+ORD00151,2025-02-08,CUST0174,Rajasthan,Electronics,USB Drive,499,1,0.0
+ORD00152,2025-07-22,CUST0032,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.15
+ORD00153,2025-10-27,CUST0028,Maharashtra,Home & Kitchen,Bedsheet,899,1,0.05
+ORD00154,2025-11-14,CUST0084,Maharashtra,Books,Python Basics,499,4,0.15
+ORD00155,2025-12-25,CUST0030,Delhi,Electronics,USB Drive,499,1,0.1
+ORD00156,2025-06-05,CUST0025,Maharashtra,Electronics,Wireless Mouse,599,5,0.0
+ORD00157,2025-08-21,CUST0108,Delhi,Fashion,Backpack,1199,1,0.15
+ORD00158,2025-09-08,CUST0009,Karnataka,Books,Python Basics,499,2,0.05
+ORD00159,2025-08-16,CUST0026,Karnataka,Fashion,Backpack,1199,4,0.05
+ORD00160,2025-07-23,CUST0117,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.0
+ORD00161,2025-01-26,CUST0033,Maharashtra,Fashion,T-Shirt,699,3,0.0
+ORD00162,2025-10-28,CUST0085,Delhi,Electronics,Headphones,1499,1,0.0
+ORD00163,2025-03-16,CUST0065,Delhi,Electronics,Keyboard,999,5,0.15
+ORD00164,2025-03-09,CUST0151,Karnataka,Electronics,Wireless Mouse,599,1,0.0
+ORD00165,2025-05-16,CUST0135,Uttar Pradesh,Electronics,Headphones,1499,1,0.1
+ORD00166,2025-08-18,CUST0152,Uttar Pradesh,Electronics,USB Drive,499,3,0.15
+ORD00167,2025-11-11,CUST0078,Madhya Pradesh,Books,Data Analysis Guide,699,1,0.15
+ORD00168,2025-09-03,CUST0176,Uttar Pradesh,Electronics,Wireless Mouse,599,3,0.1
+ORD00169,2025-02-07,CUST0156,Delhi,Books,Excel Handbook,399,4,0.05
+ORD00170,2025-05-21,CUST0141,Karnataka,Electronics,Headphones,1499,2,0.15
+ORD00171,2025-08-21,CUST0026,Uttar Pradesh,Books,Business Analytics,799,2,0.1
+ORD00172,2025-08-20,CUST0087,Madhya Pradesh,Fashion,Backpack,1199,4,0.1
+ORD00173,2025-02-18,CUST0171,West Bengal,Books,Excel Handbook,399,1,0.05
+ORD00174,2025-12-18,CUST0024,Uttar Pradesh,Home & Kitchen,Water Bottle,399,4,0.0
+ORD00175,2025-02-19,CUST0034,Bihar,Electronics,USB Drive,499,3,0.05
+ORD00176,2025-07-30,CUST0014,West Bengal,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00177,2025-02-23,CUST0040,Madhya Pradesh,Home & Kitchen,Bedsheet,899,2,0.0
+ORD00178,2025-06-29,CUST0030,West Bengal,Fashion,T-Shirt,699,3,0.05
+ORD00179,2025-10-15,CUST0158,Bihar,Fashion,Backpack,1199,5,0.15
+ORD00180,2025-04-03,CUST0087,Karnataka,Home & Kitchen,Mixer Grinder,2899,1,0.05
+ORD00181,2025-03-15,CUST0018,Delhi,Electronics,Headphones,1499,2,0.1
+ORD00182,2025-09-29,CUST0117,Karnataka,Electronics,Wireless Mouse,599,1,0.1
+ORD00183,2025-06-09,CUST0153,Uttar Pradesh,Fashion,Sneakers,2499,3,0.15
+ORD00184,2025-03-22,CUST0173,Uttar Pradesh,Electronics,Headphones,1499,3,0.0
+ORD00185,2025-12-05,CUST0114,Rajasthan,Home & Kitchen,Cookware Set,1799,2,0.15
+ORD00186,2025-09-20,CUST0029,West Bengal,Home & Kitchen,Water Bottle,399,1,0.1
+ORD00187,2025-01-24,CUST0015,Bihar,Books,Business Analytics,799,1,0.15
+ORD00188,2025-04-19,CUST0075,Karnataka,Fashion,Sneakers,2499,3,0.05
+ORD00189,2025-09-12,CUST0034,Rajasthan,Electronics,Wireless Mouse,599,3,0.0
+ORD00190,2025-02-06,CUST0112,Bihar,Fashion,Sneakers,2499,1,0.0
+ORD00191,2025-06-10,CUST0104,Rajasthan,Books,Python Basics,499,2,0.15
+ORD00192,2025-07-27,CUST0044,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.05
+ORD00193,2025-08-12,CUST0112,Rajasthan,Home & Kitchen,Mixer Grinder,2899,3,0.0
+ORD00194,2025-06-08,CUST0086,Delhi,Electronics,USB Drive,499,3,0.0
+ORD00195,2025-09-29,CUST0090,Delhi,Electronics,Wireless Mouse,599,2,0.05
+ORD00196,2025-03-16,CUST0155,Delhi,Fashion,T-Shirt,699,1,0.0
+ORD00197,2025-11-18,CUST0149,Madhya Pradesh,Electronics,Headphones,1499,2,0.15
+ORD00198,2025-03-19,CUST0114,West Bengal,Home & Kitchen,Bedsheet,899,2,0.1
+ORD00199,2025-06-30,CUST0119,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,2,0.05
+ORD00200,2025-07-08,CUST0166,Uttar Pradesh,Electronics,Wireless Mouse,599,3,0.0
+ORD00201,2025-10-25,CUST0116,Maharashtra,Books,Excel Handbook,399,2,0.0
+ORD00202,2025-09-14,CUST0116,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,1,0.0
+ORD00203,2025-09-16,CUST0064,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,2,0.0
+ORD00204,2025-07-06,CUST0100,Rajasthan,Books,Data Analysis Guide,699,1,0.05
+ORD00205,2025-11-20,CUST0085,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,2,0.0
+ORD00206,2025-05-10,CUST0039,Karnataka,Books,Business Analytics,799,3,0.15
+ORD00207,2025-06-29,CUST0034,Uttar Pradesh,Electronics,Headphones,1499,1,0.1
+ORD00208,2025-11-26,CUST0172,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,3,0.0
+ORD00209,2025-01-10,CUST0055,Karnataka,Books,Business Analytics,799,1,0.0
+ORD00210,2025-04-26,CUST0020,West Bengal,Books,Data Analysis Guide,699,5,0.0
+ORD00211,2025-12-05,CUST0034,Rajasthan,Electronics,Wireless Mouse,599,1,0.15
+ORD00212,2025-04-03,CUST0043,Madhya Pradesh,Fashion,Jeans,1599,3,0.15
+ORD00213,2025-07-06,CUST0114,West Bengal,Electronics,USB Drive,499,2,0.0
+ORD00214,2025-10-01,CUST0050,Karnataka,Books,Data Analysis Guide,699,1,0.1
+ORD00215,2025-05-25,CUST0136,Rajasthan,Books,Excel Handbook,399,3,0.15
+ORD00216,2025-11-06,CUST0014,Madhya Pradesh,Fashion,Jeans,1599,1,0.05
+ORD00217,2025-12-31,CUST0073,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,3,0.0
+ORD00218,2025-08-19,CUST0112,Uttar Pradesh,Fashion,Sneakers,2499,4,0.0
+ORD00219,2025-06-28,CUST0014,Rajasthan,Fashion,Backpack,1199,4,0.1
+ORD00220,2025-07-17,CUST0058,Bihar,Home & Kitchen,Water Bottle,399,5,0.05
+ORD00221,2025-11-29,CUST0036,Bihar,Home & Kitchen,Mixer Grinder,2899,1,0.0
+ORD00222,2025-12-23,CUST0115,Bihar,Home & Kitchen,Cookware Set,1799,3,0.1
+ORD00223,2025-05-12,CUST0141,Rajasthan,Electronics,Wireless Mouse,599,1,0.0
+ORD00224,2025-05-02,CUST0062,Rajasthan,Electronics,Keyboard,999,1,0.0
+ORD00225,2025-02-26,CUST0153,Bihar,Books,Python Basics,499,3,0.1
+ORD00226,2025-05-30,CUST0091,Maharashtra,Fashion,Jeans,1599,2,0.15
+ORD00227,2025-12-07,CUST0093,Uttar Pradesh,Books,Data Analysis Guide,699,2,0.15
+ORD00228,2025-08-29,CUST0096,West Bengal,Electronics,USB Drive,499,1,0.1
+ORD00229,2025-02-04,CUST0149,Karnataka,Electronics,Keyboard,999,1,0.0
+ORD00230,2025-06-30,CUST0176,Madhya Pradesh,Fashion,T-Shirt,699,2,0.0
+ORD00231,2025-03-11,CUST0010,West Bengal,Books,Data Analysis Guide,699,1,0.1
+ORD00232,2025-04-13,CUST0080,Rajasthan,Fashion,T-Shirt,699,4,0.05
+ORD00233,2025-01-19,CUST0074,Karnataka,Books,Business Analytics,799,3,0.0
+ORD00234,2025-05-20,CUST0112,Rajasthan,Electronics,Keyboard,999,1,0.05
+ORD00235,2025-06-23,CUST0178,Madhya Pradesh,Books,Excel Handbook,399,5,0.1
+ORD00236,2025-02-12,CUST0111,Delhi,Home & Kitchen,Bedsheet,899,3,0.0
+ORD00237,2025-02-22,CUST0079,Madhya Pradesh,Home & Kitchen,Bedsheet,899,1,0.05
+ORD00238,2025-12-20,CUST0011,Karnataka,Books,Data Analysis Guide,699,2,0.1
+ORD00239,2025-11-24,CUST0020,Rajasthan,Books,Business Analytics,799,5,0.0
+ORD00240,2025-01-16,CUST0174,Madhya Pradesh,Home & Kitchen,Water Bottle,399,1,0.15
+ORD00241,2025-02-04,CUST0093,Rajasthan,Electronics,Headphones,1499,1,0.05
+ORD00242,2025-12-14,CUST0096,Madhya Pradesh,Electronics,Headphones,1499,2,0.05
+ORD00243,2025-09-29,CUST0167,West Bengal,Electronics,Headphones,1499,1,0.05
+ORD00244,2025-01-14,CUST0133,Rajasthan,Fashion,T-Shirt,699,3,0.1
+ORD00245,2025-05-14,CUST0157,West Bengal,Electronics,Keyboard,999,3,0.0
+ORD00246,2025-03-04,CUST0116,Delhi,Books,Data Analysis Guide,699,1,0.0
+ORD00247,2025-12-16,CUST0171,Karnataka,Books,Python Basics,499,5,0.05
+ORD00248,2025-06-03,CUST0093,Maharashtra,Electronics,Keyboard,999,3,0.0
+ORD00249,2025-03-13,CUST0007,Karnataka,Electronics,Headphones,1499,1,0.1
+ORD00250,2025-10-10,CUST0017,West Bengal,Home & Kitchen,Cookware Set,1799,1,0.0
+ORD00251,2025-09-27,CUST0148,Uttar Pradesh,Books,Excel Handbook,399,2,0.1
+ORD00252,2025-11-25,CUST0175,Karnataka,Fashion,Sneakers,2499,1,0.1
+ORD00253,2025-03-08,CUST0032,Delhi,Fashion,Jeans,1599,2,0.0
+ORD00254,2025-03-24,CUST0089,West Bengal,Home & Kitchen,Water Bottle,399,1,0.0
+ORD00255,2025-04-11,CUST0071,Delhi,Electronics,Keyboard,999,2,0.15
+ORD00256,2025-09-15,CUST0149,Delhi,Home & Kitchen,Mixer Grinder,2899,2,0.15
+ORD00257,2025-10-16,CUST0021,Bihar,Fashion,Sneakers,2499,1,0.0
+ORD00258,2025-10-20,CUST0128,West Bengal,Home & Kitchen,Water Bottle,399,2,0.0
+ORD00259,2025-05-06,CUST0077,Madhya Pradesh,Home & Kitchen,Cookware Set,1799,3,0.1
+ORD00260,2025-03-22,CUST0119,Maharashtra,Electronics,Wireless Mouse,599,2,0.1
+ORD00261,2025-06-10,CUST0089,Rajasthan,Home & Kitchen,Water Bottle,399,3,0.05
+ORD00262,2025-09-21,CUST0062,Madhya Pradesh,Fashion,Sneakers,2499,2,0.05
+ORD00263,2025-08-19,CUST0013,West Bengal,Electronics,Keyboard,999,1,0.0
+ORD00264,2025-05-08,CUST0084,Karnataka,Books,Excel Handbook,399,5,0.0
+ORD00265,2025-09-13,CUST0128,West Bengal,Fashion,Jeans,1599,5,0.1
+ORD00266,2025-02-16,CUST0118,Maharashtra,Books,Python Basics,499,4,0.15
+ORD00267,2025-01-25,CUST0153,Madhya Pradesh,Fashion,Sneakers,2499,1,0.1
+ORD00268,2025-02-25,CUST0094,Rajasthan,Home & Kitchen,Mixer Grinder,2899,2,0.05
+ORD00269,2025-07-25,CUST0050,Karnataka,Home & Kitchen,Mixer Grinder,2899,1,0.15
+ORD00270,2025-07-17,CUST0072,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,2,0.15
+ORD00271,2025-07-21,CUST0143,Karnataka,Fashion,T-Shirt,699,1,0.05
+ORD00272,2025-11-05,CUST0011,Bihar,Fashion,Jeans,1599,2,0.15
+ORD00273,2025-06-20,CUST0117,Delhi,Electronics,Headphones,1499,3,0.15
+ORD00274,2025-11-10,CUST0158,West Bengal,Fashion,Sneakers,2499,1,0.1
+ORD00275,2025-12-29,CUST0005,Karnataka,Home & Kitchen,Cookware Set,1799,2,0.1
+ORD00276,2025-08-02,CUST0153,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,2,0.0
+ORD00277,2025-01-27,CUST0135,Rajasthan,Home & Kitchen,Water Bottle,399,2,0.0
+ORD00278,2025-01-17,CUST0049,Bihar,Fashion,Jeans,1599,2,0.0
+ORD00279,2025-08-03,CUST0106,Madhya Pradesh,Books,Business Analytics,799,1,0.0
+ORD00280,2025-09-23,CUST0170,Madhya Pradesh,Electronics,Headphones,1499,1,0.05
+ORD00281,2025-03-30,CUST0088,Karnataka,Books,Business Analytics,799,2,0.15
+ORD00282,2025-04-09,CUST0143,West Bengal,Home & Kitchen,Cookware Set,1799,4,0.05
+ORD00283,2025-05-28,CUST0082,Madhya Pradesh,Fashion,Sneakers,2499,3,0.1
+ORD00284,2025-05-28,CUST0098,Rajasthan,Home & Kitchen,Bedsheet,899,1,0.15
+ORD00285,2025-05-29,CUST0089,Madhya Pradesh,Home & Kitchen,Water Bottle,399,1,0.0
+ORD00286,2025-04-20,CUST0070,West Bengal,Home & Kitchen,Cookware Set,1799,1,0.15
+ORD00287,2025-11-12,CUST0063,Bihar,Fashion,T-Shirt,699,3,0.0
+ORD00288,2025-01-27,CUST0121,Uttar Pradesh,Fashion,Jeans,1599,1,0.05
+ORD00289,2025-10-09,CUST0105,Madhya Pradesh,Fashion,T-Shirt,699,5,0.0
+ORD00290,2025-05-28,CUST0023,Maharashtra,Books,Data Analysis Guide,699,1,0.0
+ORD00291,2025-08-02,CUST0010,Rajasthan,Electronics,Headphones,1499,4,0.0
+ORD00292,2025-05-29,CUST0077,Uttar Pradesh,Books,Data Analysis Guide,699,4,0.0
+ORD00293,2025-08-21,CUST0135,Madhya Pradesh,Home & Kitchen,Bedsheet,899,5,0.15
+ORD00294,2025-05-20,CUST0085,Delhi,Fashion,Backpack,1199,1,0.0
+ORD00295,2025-04-06,CUST0076,Maharashtra,Books,Business Analytics,799,1,0.05
+ORD00296,2025-08-07,CUST0103,Uttar Pradesh,Fashion,Backpack,1199,2,0.0
+ORD00297,2025-09-02,CUST0002,West Bengal,Fashion,Jeans,1599,1,0.0
+ORD00298,2025-08-17,CUST0078,Bihar,Books,Data Analysis Guide,699,3,0.05
+ORD00299,2025-12-21,CUST0120,West Bengal,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00300,2025-12-18,CUST0177,Uttar Pradesh,Fashion,Backpack,1199,2,0.05
+ORD00301,2025-11-11,CUST0123,Delhi,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00302,2025-08-01,CUST0138,Maharashtra,Books,Business Analytics,799,3,0.1
+ORD00303,2025-09-27,CUST0020,Uttar Pradesh,Fashion,T-Shirt,699,2,0.05
+ORD00304,2025-10-21,CUST0084,Madhya Pradesh,Electronics,Headphones,1499,2,0.0
+ORD00305,2025-10-26,CUST0115,Bihar,Electronics,Headphones,1499,2,0.15
+ORD00306,2025-09-20,CUST0015,Madhya Pradesh,Books,Data Analysis Guide,699,2,0.15
+ORD00307,2025-07-22,CUST0056,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.0
+ORD00308,2025-06-26,CUST0016,Uttar Pradesh,Electronics,USB Drive,499,3,0.15
+ORD00309,2025-05-27,CUST0165,Rajasthan,Books,Python Basics,499,2,0.0
+ORD00310,2025-08-18,CUST0097,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,3,0.1
+ORD00311,2025-03-02,CUST0101,Delhi,Fashion,Sneakers,2499,1,0.15
+ORD00312,2025-01-12,CUST0173,Rajasthan,Fashion,T-Shirt,699,5,0.1
+ORD00313,2025-05-07,CUST0071,Maharashtra,Books,Data Analysis Guide,699,2,0.0
+ORD00314,2025-12-05,CUST0062,Maharashtra,Electronics,Wireless Mouse,599,2,0.0
+ORD00315,2025-11-01,CUST0173,Bihar,Electronics,Wireless Mouse,599,1,0.15
+ORD00316,2025-07-25,CUST0056,Bihar,Fashion,T-Shirt,699,2,0.15
+ORD00317,2025-04-30,CUST0082,Karnataka,Fashion,Sneakers,2499,3,0.15
+ORD00318,2025-03-15,CUST0057,Rajasthan,Fashion,Sneakers,2499,5,0.15
+ORD00319,2025-02-01,CUST0045,Rajasthan,Home & Kitchen,Bedsheet,899,2,0.15
+ORD00320,2025-06-26,CUST0135,Karnataka,Books,Python Basics,499,4,0.1
+ORD00321,2025-03-18,CUST0138,Madhya Pradesh,Books,Excel Handbook,399,1,0.0
+ORD00322,2025-06-03,CUST0119,Bihar,Fashion,Jeans,1599,3,0.0
+ORD00323,2025-10-13,CUST0063,West Bengal,Books,Excel Handbook,399,2,0.1
+ORD00324,2025-11-28,CUST0095,Uttar Pradesh,Fashion,Sneakers,2499,1,0.1
+ORD00325,2025-05-18,CUST0155,Bihar,Fashion,T-Shirt,699,1,0.15
+ORD00326,2025-10-28,CUST0056,Madhya Pradesh,Electronics,Headphones,1499,3,0.15
+ORD00327,2025-06-05,CUST0055,Maharashtra,Fashion,Sneakers,2499,4,0.0
+ORD00328,2025-05-05,CUST0102,Maharashtra,Electronics,USB Drive,499,2,0.0
+ORD00329,2025-07-14,CUST0079,West Bengal,Home & Kitchen,Bedsheet,899,2,0.05
+ORD00330,2025-08-27,CUST0082,Maharashtra,Home & Kitchen,Cookware Set,1799,1,0.1
+ORD00331,2025-07-31,CUST0038,Bihar,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00332,2025-06-01,CUST0059,Rajasthan,Home & Kitchen,Cookware Set,1799,1,0.05
+ORD00333,2025-10-09,CUST0066,Madhya Pradesh,Fashion,Backpack,1199,2,0.05
+ORD00334,2025-03-28,CUST0044,Delhi,Books,Excel Handbook,399,3,0.05
+ORD00335,2025-10-05,CUST0135,Bihar,Books,Data Analysis Guide,699,5,0.0
+ORD00336,2025-01-04,CUST0018,Delhi,Electronics,Wireless Mouse,599,2,0.0
+ORD00337,2025-09-16,CUST0159,Madhya Pradesh,Electronics,Headphones,1499,2,0.0
+ORD00338,2025-01-04,CUST0004,Bihar,Books,Python Basics,499,2,0.1
+ORD00339,2025-01-09,CUST0046,Uttar Pradesh,Home & Kitchen,Bedsheet,899,2,0.1
+ORD00340,2025-05-04,CUST0065,Karnataka,Electronics,Headphones,1499,1,0.15
+ORD00341,2025-02-10,CUST0118,Maharashtra,Home & Kitchen,Cookware Set,1799,1,0.1
+ORD00342,2025-12-17,CUST0168,Bihar,Fashion,Sneakers,2499,3,0.0
+ORD00343,2025-07-14,CUST0015,Bihar,Electronics,USB Drive,499,1,0.1
+ORD00344,2025-09-13,CUST0145,Uttar Pradesh,Fashion,T-Shirt,699,3,0.05
+ORD00345,2025-04-19,CUST0122,West Bengal,Electronics,Headphones,1499,4,0.15
+ORD00346,2025-12-17,CUST0145,Bihar,Electronics,Wireless Mouse,599,4,0.15
+ORD00347,2025-01-09,CUST0037,Rajasthan,Fashion,Sneakers,2499,5,0.15
+ORD00348,2025-03-25,CUST0100,Karnataka,Electronics,Keyboard,999,2,0.15
+ORD00349,2025-12-19,CUST0089,Bihar,Books,Data Analysis Guide,699,3,0.15
+ORD00350,2025-04-29,CUST0155,Rajasthan,Electronics,USB Drive,499,3,0.05
+ORD00351,2025-11-21,CUST0126,Maharashtra,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00352,2025-08-10,CUST0170,Rajasthan,Home & Kitchen,Cookware Set,1799,1,0.15
+ORD00353,2025-05-07,CUST0069,Delhi,Electronics,Keyboard,999,3,0.0
+ORD00354,2025-07-19,CUST0024,Bihar,Books,Data Analysis Guide,699,1,0.0
+ORD00355,2025-07-04,CUST0034,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,3,0.0
+ORD00356,2025-08-18,CUST0105,Uttar Pradesh,Fashion,Backpack,1199,2,0.15
+ORD00357,2025-07-01,CUST0154,Karnataka,Electronics,Wireless Mouse,599,2,0.15
+ORD00358,2025-05-30,CUST0144,Maharashtra,Books,Python Basics,499,2,0.0
+ORD00359,2025-03-28,CUST0069,Madhya Pradesh,Fashion,Backpack,1199,1,0.05
+ORD00360,2025-03-27,CUST0077,Madhya Pradesh,Fashion,T-Shirt,699,2,0.1
+ORD00361,2025-05-09,CUST0153,Maharashtra,Electronics,Keyboard,999,4,0.1
+ORD00362,2025-03-11,CUST0086,Rajasthan,Books,Python Basics,499,1,0.1
+ORD00363,2025-06-21,CUST0035,West Bengal,Home & Kitchen,Cookware Set,1799,2,0.15
+ORD00364,2025-09-03,CUST0082,West Bengal,Home & Kitchen,Water Bottle,399,1,0.1
+ORD00365,2025-06-16,CUST0094,Uttar Pradesh,Books,Data Analysis Guide,699,1,0.1
+ORD00366,2025-12-16,CUST0119,Maharashtra,Fashion,Jeans,1599,3,0.0
+ORD00367,2025-12-21,CUST0173,Madhya Pradesh,Books,Business Analytics,799,1,0.1
+ORD00368,2025-05-04,CUST0109,Rajasthan,Fashion,Sneakers,2499,1,0.0
+ORD00369,2025-11-03,CUST0137,Rajasthan,Electronics,USB Drive,499,2,0.1
+ORD00370,2025-12-26,CUST0153,Uttar Pradesh,Electronics,Keyboard,999,4,0.15
+ORD00371,2025-12-03,CUST0166,Bihar,Electronics,Headphones,1499,2,0.0
+ORD00372,2025-08-09,CUST0067,Maharashtra,Books,Business Analytics,799,1,0.0
+ORD00373,2025-07-11,CUST0177,Delhi,Fashion,Backpack,1199,1,0.15
+ORD00374,2025-09-05,CUST0022,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00375,2025-06-09,CUST0134,Madhya Pradesh,Fashion,Sneakers,2499,1,0.0
+ORD00376,2025-02-19,CUST0082,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,2,0.1
+ORD00377,2025-12-30,CUST0166,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.05
+ORD00378,2025-09-22,CUST0085,Rajasthan,Fashion,Jeans,1599,1,0.0
+ORD00379,2025-07-27,CUST0164,Rajasthan,Books,Data Analysis Guide,699,2,0.0
+ORD00380,2025-11-11,CUST0152,Rajasthan,Books,Python Basics,499,4,0.1
+ORD00381,2025-12-27,CUST0017,Uttar Pradesh,Books,Python Basics,499,1,0.05
+ORD00382,2025-06-16,CUST0068,Madhya Pradesh,Fashion,Sneakers,2499,1,0.0
+ORD00383,2025-11-09,CUST0090,Karnataka,Home & Kitchen,Cookware Set,1799,1,0.0
+ORD00384,2025-12-11,CUST0158,Uttar Pradesh,Books,Data Analysis Guide,699,3,0.05
+ORD00385,2025-03-02,CUST0047,Karnataka,Fashion,Sneakers,2499,1,0.0
+ORD00386,2025-08-03,CUST0099,Rajasthan,Fashion,Backpack,1199,2,0.15
+ORD00387,2025-11-22,CUST0143,Delhi,Fashion,Backpack,1199,2,0.0
+ORD00388,2025-03-13,CUST0159,Bihar,Books,Business Analytics,799,1,0.1
+ORD00389,2025-09-06,CUST0144,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00390,2025-08-01,CUST0126,Delhi,Books,Excel Handbook,399,3,0.1
+ORD00391,2025-04-23,CUST0058,West Bengal,Electronics,Wireless Mouse,599,1,0.05
+ORD00392,2025-10-17,CUST0141,Uttar Pradesh,Fashion,Backpack,1199,3,0.1
+ORD00393,2025-10-06,CUST0139,Bihar,Electronics,Keyboard,999,3,0.05
+ORD00394,2025-08-06,CUST0077,Bihar,Books,Data Analysis Guide,699,1,0.0
+ORD00395,2025-06-28,CUST0113,Uttar Pradesh,Books,Business Analytics,799,3,0.0
+ORD00396,2025-10-29,CUST0162,Rajasthan,Fashion,Jeans,1599,2,0.15
+ORD00397,2025-04-16,CUST0146,Karnataka,Fashion,Jeans,1599,3,0.0
+ORD00398,2025-06-15,CUST0075,West Bengal,Home & Kitchen,Water Bottle,399,5,0.05
+ORD00399,2025-07-30,CUST0168,Delhi,Electronics,Headphones,1499,4,0.05
+ORD00400,2025-03-16,CUST0174,Rajasthan,Fashion,Jeans,1599,3,0.0
+ORD00401,2025-10-23,CUST0097,Madhya Pradesh,Books,Data Analysis Guide,699,2,0.1
+ORD00402,2025-07-26,CUST0178,Karnataka,Electronics,Wireless Mouse,599,2,0.05
+ORD00403,2025-06-17,CUST0118,Karnataka,Books,Excel Handbook,399,2,0.0
+ORD00404,2025-04-22,CUST0127,West Bengal,Electronics,USB Drive,499,5,0.0
+ORD00405,2025-06-22,CUST0145,Madhya Pradesh,Home & Kitchen,Bedsheet,899,2,0.0
+ORD00406,2025-01-24,CUST0005,Uttar Pradesh,Home & Kitchen,Mixer Grinder,2899,1,0.1
+ORD00407,2025-08-22,CUST0052,Delhi,Fashion,Backpack,1199,1,0.1
+ORD00408,2025-05-21,CUST0065,Uttar Pradesh,Home & Kitchen,Water Bottle,399,1,0.05
+ORD00409,2025-01-27,CUST0180,Maharashtra,Home & Kitchen,Water Bottle,399,1,0.05
+ORD00410,2025-12-27,CUST0123,Uttar Pradesh,Books,Python Basics,499,1,0.0
+ORD00411,2025-09-23,CUST0003,Karnataka,Fashion,Jeans,1599,2,0.0
+ORD00412,2025-12-22,CUST0059,Rajasthan,Electronics,USB Drive,499,1,0.0
+ORD00413,2025-02-22,CUST0036,Rajasthan,Electronics,Wireless Mouse,599,1,0.05
+ORD00414,2025-02-05,CUST0157,Delhi,Fashion,Jeans,1599,2,0.0
+ORD00415,2025-04-20,CUST0106,Madhya Pradesh,Books,Business Analytics,799,2,0.0
+ORD00416,2025-02-21,CUST0151,Rajasthan,Fashion,T-Shirt,699,1,0.0
+ORD00417,2025-06-11,CUST0071,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,3,0.0
+ORD00418,2025-12-20,CUST0053,Maharashtra,Fashion,Sneakers,2499,1,0.05
+ORD00419,2025-11-27,CUST0127,Rajasthan,Books,Business Analytics,799,1,0.0
+ORD00420,2025-09-13,CUST0136,Bihar,Electronics,Headphones,1499,2,0.0
+ORD00421,2025-03-09,CUST0108,Karnataka,Home & Kitchen,Bedsheet,899,1,0.15
+ORD00422,2025-02-07,CUST0004,West Bengal,Fashion,Backpack,1199,1,0.0
+ORD00423,2025-01-31,CUST0130,West Bengal,Fashion,T-Shirt,699,4,0.1
+ORD00424,2025-12-26,CUST0138,Delhi,Books,Excel Handbook,399,2,0.15
+ORD00425,2025-06-08,CUST0040,Karnataka,Home & Kitchen,Mixer Grinder,2899,1,0.0
+ORD00426,2025-06-08,CUST0015,Maharashtra,Books,Python Basics,499,2,0.0
+ORD00427,2025-03-01,CUST0015,West Bengal,Electronics,USB Drive,499,2,0.15
+ORD00428,2025-01-07,CUST0042,Madhya Pradesh,Fashion,T-Shirt,699,3,0.0
+ORD00429,2025-03-27,CUST0031,Bihar,Home & Kitchen,Bedsheet,899,1,0.05
+ORD00430,2025-05-20,CUST0148,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,2,0.05
+ORD00431,2025-09-19,CUST0146,Delhi,Books,Excel Handbook,399,1,0.1
+ORD00432,2025-05-11,CUST0173,Uttar Pradesh,Home & Kitchen,Water Bottle,399,3,0.15
+ORD00433,2025-01-23,CUST0063,Bihar,Fashion,T-Shirt,699,3,0.0
+ORD00434,2025-07-16,CUST0010,Rajasthan,Books,Business Analytics,799,4,0.0
+ORD00435,2025-05-08,CUST0070,Uttar Pradesh,Fashion,Sneakers,2499,2,0.05
+ORD00436,2025-09-15,CUST0046,Maharashtra,Home & Kitchen,Mixer Grinder,2899,2,0.0
+ORD00437,2025-02-05,CUST0080,Karnataka,Electronics,USB Drive,499,4,0.05
+ORD00438,2025-01-05,CUST0145,West Bengal,Electronics,USB Drive,499,1,0.05
+ORD00439,2025-07-08,CUST0051,Maharashtra,Fashion,Backpack,1199,2,0.1
+ORD00440,2025-07-29,CUST0089,Bihar,Fashion,T-Shirt,699,1,0.15
+ORD00441,2025-12-03,CUST0027,Maharashtra,Home & Kitchen,Mixer Grinder,2899,1,0.05
+ORD00442,2025-09-09,CUST0072,Uttar Pradesh,Fashion,Backpack,1199,5,0.0
+ORD00443,2025-09-24,CUST0118,Uttar Pradesh,Electronics,Headphones,1499,2,0.05
+ORD00444,2025-11-23,CUST0152,Bihar,Electronics,Headphones,1499,3,0.0
+ORD00445,2025-05-02,CUST0101,Karnataka,Books,Data Analysis Guide,699,1,0.05
+ORD00446,2025-05-20,CUST0035,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,1,0.0
+ORD00447,2025-03-26,CUST0105,Uttar Pradesh,Fashion,T-Shirt,699,2,0.05
+ORD00448,2025-08-20,CUST0031,Uttar Pradesh,Home & Kitchen,Water Bottle,399,1,0.05
+ORD00449,2025-12-27,CUST0056,Karnataka,Fashion,Sneakers,2499,2,0.0
+ORD00450,2025-12-31,CUST0102,Bihar,Fashion,T-Shirt,699,1,0.05
+ORD00451,2025-03-31,CUST0116,Maharashtra,Home & Kitchen,Bedsheet,899,1,0.1
+ORD00452,2025-02-22,CUST0032,Bihar,Electronics,USB Drive,499,3,0.0
+ORD00453,2025-03-08,CUST0096,Uttar Pradesh,Electronics,Headphones,1499,1,0.1
+ORD00454,2025-01-12,CUST0166,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,5,0.0
+ORD00455,2025-06-19,CUST0013,Delhi,Fashion,T-Shirt,699,1,0.1
+ORD00456,2025-09-12,CUST0045,Karnataka,Books,Excel Handbook,399,1,0.1
+ORD00457,2025-05-21,CUST0009,Maharashtra,Fashion,Jeans,1599,1,0.0
+ORD00458,2025-07-30,CUST0016,Uttar Pradesh,Home & Kitchen,Cookware Set,1799,4,0.1
+ORD00459,2025-03-12,CUST0064,Bihar,Home & Kitchen,Cookware Set,1799,2,0.15
+ORD00460,2025-09-03,CUST0089,Karnataka,Books,Business Analytics,799,2,0.1
+ORD00461,2025-04-03,CUST0057,Bihar,Books,Business Analytics,799,1,0.15
+ORD00462,2025-08-30,CUST0060,Delhi,Home & Kitchen,Mixer Grinder,2899,2,0.15
+ORD00463,2025-12-03,CUST0015,Maharashtra,Electronics,Headphones,1499,1,0.15
+ORD00464,2025-03-30,CUST0082,Karnataka,Books,Business Analytics,799,1,0.15
+ORD00465,2025-10-18,CUST0049,Madhya Pradesh,Electronics,Keyboard,999,2,0.15
+ORD00466,2025-09-09,CUST0060,Maharashtra,Home & Kitchen,Water Bottle,399,1,0.0
+ORD00467,2025-01-01,CUST0052,Delhi,Electronics,USB Drive,499,1,0.15
+ORD00468,2025-06-15,CUST0151,Delhi,Home & Kitchen,Water Bottle,399,1,0.0
+ORD00469,2025-02-07,CUST0151,Uttar Pradesh,Electronics,Keyboard,999,1,0.1
+ORD00470,2025-06-15,CUST0112,Madhya Pradesh,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00471,2025-12-29,CUST0092,Maharashtra,Home & Kitchen,Water Bottle,399,5,0.15
+ORD00472,2025-06-07,CUST0033,Delhi,Fashion,Backpack,1199,3,0.05
+ORD00473,2025-10-18,CUST0082,Maharashtra,Electronics,USB Drive,499,1,0.15
+ORD00474,2025-03-14,CUST0061,Karnataka,Electronics,USB Drive,499,1,0.0
+ORD00475,2025-11-22,CUST0172,Karnataka,Home & Kitchen,Water Bottle,399,4,0.0
+ORD00476,2025-05-16,CUST0090,West Bengal,Books,Python Basics,499,1,0.0
+ORD00477,2025-01-25,CUST0043,Rajasthan,Electronics,Wireless Mouse,599,1,0.1
+ORD00478,2025-06-29,CUST0123,Maharashtra,Books,Excel Handbook,399,2,0.0
+ORD00479,2025-02-07,CUST0076,Bihar,Fashion,Backpack,1199,3,0.0
+ORD00480,2025-02-23,CUST0097,Delhi,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00481,2025-06-23,CUST0124,Bihar,Electronics,Wireless Mouse,599,2,0.15
+ORD00482,2025-11-07,CUST0014,Uttar Pradesh,Books,Data Analysis Guide,699,4,0.0
+ORD00483,2025-04-08,CUST0139,West Bengal,Home & Kitchen,Water Bottle,399,2,0.15
+ORD00484,2025-05-02,CUST0147,Madhya Pradesh,Home & Kitchen,Bedsheet,899,1,0.1
+ORD00485,2025-07-04,CUST0076,Madhya Pradesh,Fashion,T-Shirt,699,1,0.0
+ORD00486,2025-01-14,CUST0021,Madhya Pradesh,Fashion,T-Shirt,699,1,0.05
+ORD00487,2025-07-23,CUST0024,Rajasthan,Electronics,Keyboard,999,2,0.05
+ORD00488,2025-07-15,CUST0012,West Bengal,Fashion,Sneakers,2499,1,0.1
+ORD00489,2025-05-15,CUST0145,Bihar,Books,Excel Handbook,399,1,0.05
+ORD00490,2025-02-13,CUST0106,Maharashtra,Fashion,T-Shirt,699,2,0.15
+ORD00491,2025-09-25,CUST0176,Madhya Pradesh,Electronics,USB Drive,499,2,0.15
+ORD00492,2025-06-03,CUST0129,Delhi,Fashion,Backpack,1199,1,0.0
+ORD00493,2025-03-30,CUST0055,Maharashtra,Electronics,USB Drive,499,4,0.0
+ORD00494,2025-08-05,CUST0052,Delhi,Fashion,T-Shirt,699,1,0.1
+ORD00495,2025-02-04,CUST0102,Karnataka,Home & Kitchen,Bedsheet,899,1,0.15
+ORD00496,2025-01-07,CUST0151,Rajasthan,Home & Kitchen,Cookware Set,1799,3,0.15
+ORD00497,2025-03-18,CUST0150,Uttar Pradesh,Electronics,USB Drive,499,1,0.15
+ORD00498,2025-05-27,CUST0106,West Bengal,Electronics,Wireless Mouse,599,3,0.05
+ORD00499,2025-10-20,CUST0045,West Bengal,Books,Excel Handbook,399,2,0.0
+ORD00500,2025-11-13,CUST0010,Rajasthan,Books,Data Analysis Guide,699,2,0.1
+ORD00501,2025-01-26,CUST0096,Bihar,Home & Kitchen,Water Bottle,399,3,0.05
+ORD00502,2025-06-09,CUST0179,Uttar Pradesh,Home & Kitchen,Bedsheet,899,1,0.1
+ORD00503,2025-06-03,CUST0083,West Bengal,Fashion,Jeans,1599,5,0.1
+ORD00504,2025-04-07,CUST0125,Karnataka,Books,Python Basics,499,2,0.1
+ORD00505,2025-02-03,CUST0104,Delhi,Electronics,Headphones,1499,1,0.15
+ORD00506,2025-04-09,CUST0015,Maharashtra,Electronics,Headphones,1499,4,0.0
+ORD00507,2025-01-26,CUST0071,Karnataka,Electronics,USB Drive,499,4,0.0
+ORD00508,2025-11-22,CUST0062,Karnataka,Books,Excel Handbook,399,4,0.0
+ORD00509,2025-04-01,CUST0151,Karnataka,Books,Excel Handbook,399,5,0.1
+ORD00510,2025-05-13,CUST0073,Bihar,Home & Kitchen,Water Bottle,399,3,0.0
+ORD00511,2025-03-25,CUST0057,Maharashtra,Books,Python Basics,499,3,0.0
+ORD00512,2025-11-30,CUST0175,Bihar,Fashion,Sneakers,2499,2,0.0
+ORD00513,2025-11-28,CUST0058,West Bengal,Books,Data Analysis Guide,699,1,0.0
+ORD00514,2025-08-05,CUST0118,West Bengal,Home & Kitchen,Bedsheet,899,4,0.05
+ORD00515,2025-06-04,CUST0102,Uttar Pradesh,Fashion,Backpack,1199,2,0.15
+ORD00516,2025-10-15,CUST0073,West Bengal,Electronics,Keyboard,999,2,0.15
+ORD00517,2025-02-02,CUST0164,Karnataka,Electronics,USB Drive,499,1,0.05
+ORD00518,2025-12-02,CUST0049,Delhi,Home & Kitchen,Bedsheet,899,3,0.05
+ORD00519,2025-11-04,CUST0175,Delhi,Fashion,T-Shirt,699,2,0.05
+ORD00520,2025-06-01,CUST0104,Rajasthan,Electronics,USB Drive,499,1,0.1
+ORD00521,2025-06-25,CUST0176,Madhya Pradesh,Electronics,Headphones,1499,3,0.0
+ORD00522,2025-03-29,CUST0047,West Bengal,Home & Kitchen,Bedsheet,899,3,0.15
+ORD00523,2025-03-07,CUST0047,Karnataka,Electronics,USB Drive,499,3,0.15
+ORD00524,2025-07-01,CUST0108,Karnataka,Electronics,Headphones,1499,1,0.05
+ORD00525,2025-10-27,CUST0121,Bihar,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00526,2025-04-10,CUST0136,West Bengal,Electronics,USB Drive,499,2,0.1
+ORD00527,2025-03-19,CUST0088,Rajasthan,Books,Python Basics,499,1,0.0
+ORD00528,2025-06-11,CUST0021,Madhya Pradesh,Books,Data Analysis Guide,699,3,0.0
+ORD00529,2025-06-10,CUST0116,West Bengal,Home & Kitchen,Water Bottle,399,2,0.0
+ORD00530,2025-10-23,CUST0023,Delhi,Fashion,Jeans,1599,3,0.1
+ORD00531,2025-07-26,CUST0099,Bihar,Books,Excel Handbook,399,2,0.1
+ORD00532,2025-07-11,CUST0136,Maharashtra,Electronics,Headphones,1499,4,0.05
+ORD00533,2025-11-17,CUST0178,Karnataka,Electronics,Wireless Mouse,599,3,0.0
+ORD00534,2025-02-22,CUST0079,Delhi,Home & Kitchen,Water Bottle,399,1,0.15
+ORD00535,2025-06-02,CUST0134,Karnataka,Electronics,Wireless Mouse,599,4,0.1
+ORD00536,2025-06-25,CUST0092,Maharashtra,Books,Data Analysis Guide,699,5,0.1
+ORD00537,2025-01-10,CUST0055,Bihar,Fashion,Backpack,1199,1,0.0
+ORD00538,2025-07-07,CUST0097,West Bengal,Fashion,T-Shirt,699,3,0.0
+ORD00539,2025-12-05,CUST0013,Uttar Pradesh,Electronics,Wireless Mouse,599,1,0.0
+ORD00540,2025-07-14,CUST0122,Delhi,Books,Excel Handbook,399,1,0.05
+ORD00541,2025-06-04,CUST0170,West Bengal,Fashion,T-Shirt,699,2,0.0
+ORD00542,2025-02-23,CUST0031,West Bengal,Fashion,Backpack,1199,2,0.15
+ORD00543,2025-09-12,CUST0068,Maharashtra,Electronics,Wireless Mouse,599,1,0.0
+ORD00544,2025-06-01,CUST0128,Maharashtra,Home & Kitchen,Cookware Set,1799,1,0.15
+ORD00545,2025-05-01,CUST0029,Madhya Pradesh,Books,Business Analytics,799,1,0.0
+ORD00546,2025-09-19,CUST0066,Maharashtra,Fashion,T-Shirt,699,1,0.0
+ORD00547,2025-05-16,CUST0045,Bihar,Books,Business Analytics,799,2,0.0
+ORD00548,2025-12-13,CUST0025,Bihar,Home & Kitchen,Bedsheet,899,1,0.0
+ORD00549,2025-12-06,CUST0092,Madhya Pradesh,Electronics,Headphones,1499,2,0.05
+ORD00550,2025-07-10,CUST0030,Rajasthan,Home & Kitchen,Mixer Grinder,2899,3,0.0
+ORD00551,2025-05-20,CUST0108,Delhi,Books,Excel Handbook,399,3,0.1
+ORD00552,2025-12-23,CUST0027,Rajasthan,Electronics,Headphones,1499,3,0.0
+ORD00553,2025-04-03,CUST0157,Bihar,Books,Excel Handbook,399,2,0.05
+ORD00554,2025-09-07,CUST0113,Bihar,Fashion,Backpack,1199,1,0.1
+ORD00555,2025-12-02,CUST0148,Maharashtra,Electronics,Keyboard,999,1,0.15
+ORD00556,2025-08-10,CUST0124,Karnataka,Home & Kitchen,Mixer Grinder,2899,2,0.0
+ORD00557,2025-10-13,CUST0014,Bihar,Books,Data Analysis Guide,699,4,0.15
+ORD00558,2025-09-11,CUST0126,Karnataka,Fashion,Backpack,1199,3,0.0
+ORD00559,2025-05-23,CUST0141,Rajasthan,Fashion,Sneakers,2499,1,0.0
+ORD00560,2025-02-10,CUST0115,Uttar Pradesh,Books,Data Analysis Guide,699,2,0.15
+ORD00561,2025-06-11,CUST0168,Bihar,Books,Excel Handbook,399,1,0.1
+ORD00562,2025-07-31,CUST0001,Uttar Pradesh,Electronics,USB Drive,499,1,0.15
+ORD00563,2025-12-02,CUST0094,Bihar,Home & Kitchen,Water Bottle,399,2,0.05
+ORD00564,2025-06-19,CUST0154,Madhya Pradesh,Fashion,Backpack,1199,2,0.15
+ORD00565,2025-02-28,CUST0001,Karnataka,Home & Kitchen,Cookware Set,1799,1,0.0
+ORD00566,2025-10-08,CUST0012,Delhi,Home & Kitchen,Bedsheet,899,2,0.0
+ORD00567,2025-07-29,CUST0051,Maharashtra,Books,Data Analysis Guide,699,1,0.15
+ORD00568,2025-04-21,CUST0087,Uttar Pradesh,Electronics,USB Drive,499,2,0.0
+ORD00569,2025-11-21,CUST0032,Madhya Pradesh,Books,Python Basics,499,3,0.15
+ORD00570,2025-09-13,CUST0142,Rajasthan,Books,Data Analysis Guide,699,1,0.0
+ORD00571,2025-12-21,CUST0027,Rajasthan,Books,Data Analysis Guide,699,2,0.0
+ORD00572,2025-08-03,CUST0071,Rajasthan,Home & Kitchen,Cookware Set,1799,5,0.0
+ORD00573,2025-08-20,CUST0106,West Bengal,Home & Kitchen,Bedsheet,899,3,0.0
+ORD00574,2025-04-13,CUST0176,Karnataka,Home & Kitchen,Water Bottle,399,1,0.05
+ORD00575,2025-09-15,CUST0030,Karnataka,Fashion,Jeans,1599,2,0.05
+ORD00576,2025-12-12,CUST0074,Rajasthan,Books,Excel Handbook,399,3,0.15
+ORD00577,2025-01-13,CUST0172,Bihar,Electronics,Wireless Mouse,599,1,0.0
+ORD00578,2025-03-24,CUST0038,Bihar,Fashion,Sneakers,2499,5,0.05
+ORD00579,2025-10-05,CUST0027,Maharashtra,Home & Kitchen,Water Bottle,399,1,0.1
+ORD00580,2025-09-19,CUST0178,Bihar,Books,Data Analysis Guide,699,3,0.05
+ORD00581,2025-08-02,CUST0142,Bihar,Books,Excel Handbook,399,4,0.05
+ORD00582,2025-04-14,CUST0058,Karnataka,Electronics,Keyboard,999,2,0.1
+ORD00583,2025-05-31,CUST0048,Delhi,Fashion,Jeans,1599,2,0.0
+ORD00584,2025-01-21,CUST0068,Delhi,Electronics,USB Drive,499,2,0.15
+ORD00585,2025-01-03,CUST0011,Delhi,Fashion,Sneakers,2499,1,0.0
+ORD00586,2025-11-17,CUST0126,Karnataka,Home & Kitchen,Mixer Grinder,2899,2,0.05
+ORD00587,2025-09-27,CUST0134,Uttar Pradesh,Electronics,Keyboard,999,1,0.0
+ORD00588,2025-10-06,CUST0090,Maharashtra,Fashion,Backpack,1199,2,0.0
+ORD00589,2025-06-19,CUST0159,Madhya Pradesh,Fashion,Sneakers,2499,1,0.0
+ORD00590,2025-12-09,CUST0165,Maharashtra,Electronics,Wireless Mouse,599,1,0.0
+ORD00591,2025-07-15,CUST0099,West Bengal,Electronics,Keyboard,999,4,0.0
+ORD00592,2025-09-22,CUST0132,Madhya Pradesh,Home & Kitchen,Mixer Grinder,2899,3,0.05
+ORD00593,2025-06-01,CUST0083,Uttar Pradesh,Books,Python Basics,499,4,0.0
+ORD00594,2025-10-03,CUST0054,Maharashtra,Electronics,Headphones,1499,2,0.0
+ORD00595,2025-04-16,CUST0166,Uttar Pradesh,Books,Python Basics,499,2,0.1
+ORD00596,2025-08-24,CUST0023,Uttar Pradesh,Fashion,T-Shirt,699,3,0.0
+ORD00597,2025-05-09,CUST0059,West Bengal,Electronics,Headphones,1499,2,0.15
+ORD00598,2025-08-19,CUST0081,Bihar,Books,Excel Handbook,399,2,0.1
+ORD00599,2025-10-01,CUST0017,Bihar,Books,Python Basics,499,1,0.15
+ORD00600,2025-09-15,CUST0156,Uttar Pradesh,Electronics,Keyboard,999,1,0.05
